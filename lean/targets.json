@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-030836-C9E5-ErdosDivisorPrefixRatiosAreUnbounded",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0e71a777e8aa7af2992e6a3e8b752b457de409d65153b24394f71baccc605f9f",
+      "source": {
+        "revision": "1c75b53093c0ead23aa66e11ce7ab018dc8851f4",
+        "path": "README.md",
+        "sha256": "7cf75d4dbcb55596ee579f97cb4aa73c4e2bbfcf0e4af38d036b9900525fe506",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems, problem 1054, last clause of the problem statement. Kovač’s author manuscript of 17 May 2026, page 1, Problem paragraph, last clause.",
+        "prior_credit": "Bloom attributes the question to Paul Erdős and points to B2 in Guy’s 2004 collection. The wording is verified in Bloom’s index and Kovač’s manuscript. The exact wording of B2 remains unverified. The contributors to linrock/math-proofs provide the affirmative Lean result in answer_iii."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $m$, list its positive divisors in increasing order as $1=d_1<\\cdots<d_{\\tau(m)}=m$. Let $f(n)$ be the least positive integer $m$ for which $n=\\sum_{i=1}^k d_i$ for some $1\\le k\\le\\tau(m)$. Set $f(n)=0$ when no such $m$ exists.\n\nIs $\\displaystyle\\limsup_{n\\to\\infty}\\frac{f(n)}{n}=+\\infty$? Equivalently, for every real $A>0$ and every natural number $B$, there is a natural number $n>B$ with $f(n)>An$.",
+          "title": "Unbounded divisor-prefix ratios in Erdős Problem 1054",
+          "value": "A precise target for whether the least integer realizing a divisor-prefix sum can exceed any fixed multiple of that sum arbitrarily far out."
+        },
+        "zh": {
+          "statement": "对每个正整数 $m$，将其正约数按递增顺序列为 $1=d_1<\\cdots<d_{\\tau(m)}=m$。令 $f(n)$ 为满足 $n=\\sum_{i=1}^k d_i$（其中 $1\\le k\\le\\tau(m)$）的最小正整数 $m$。若不存在这样的 $m$，约定 $f(n)=0$。\n\n问 $\\displaystyle\\limsup_{n\\to\\infty}\\frac{f(n)}{n}=+\\infty$ 是否成立？等价地，是否对每个实数 $A>0$ 和每个自然数 $B$，都存在自然数 $n>B$ 使得 $f(n)>An$？",
+          "title": "约数前缀和的最小表示比是否无界（埃尔德什第 1054 题）",
+          "value": "精确表达约数前缀和的最小表示整数是否能在任意远处超过该和的任意固定倍数。"
+        }
+      }
+    }
+  }
 }
